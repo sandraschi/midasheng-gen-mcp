@@ -62,3 +62,7 @@ logs/
 # OS
 Thumbs.db
 .DS_Store
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
