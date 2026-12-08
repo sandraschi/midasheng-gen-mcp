@@ -11,8 +11,8 @@ fallback chains.
 | `MIDASHENG_BACKEND_PORT` | `11159` | Backend port (REST + MCP /mcp) |
 | `MIDASHENG_FRONTEND_PORT` | `11160` | Vite frontend port |
 | `MIDASHENG_HF_MODEL_ID` | `mispeech/midashenglm-gen` | Hugging Face model repo |
-| MIDASHENG_DEVICE | uto | uto (CUDA when available), cuda, or cpu |
-| MIDASHENG_DTYPE | p32 | p32 (default, works) or p16 (experimental - raises Float/Half matmul errors in this custom model) |
+| MIDASHENG_DEVICE | auto | auto (CUDA when available), cuda, or cpu |
+| MIDASHENG_DTYPE | fp32 | fp32 (default, works) or fp16 (experimental - raises Float/Half matmul errors in this custom model) |
 | `MIDASHENG_PRELOAD_MODEL` | `0` | `1` loads the model at server startup instead of lazily |
 | `MIDASHENG_DEFAULT_CFG` | `2.0` | Default classifier-free guidance |
 | `MIDASHENG_DEFAULT_STOP_THRESHOLD` | `0.5` | Default stop-head threshold |
